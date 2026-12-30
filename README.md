@@ -54,9 +54,9 @@ All three are live now. [Email me](mailto:imanthasandirigama23@gmail.com?subject
 
 | Website | What it does | Stack | Demo |
 |---|---|---|---|
-| **Website 1 name** | One-line description | Stack | [Live demo](https://example.com) |
-| **Website 2 name** | One-line description | Stack | [Live demo](https://example.com) |
-| **Website 3 name** | One-line description | Stack | [Live demo](https://example.com) |
+| Melty Scoop | An interactive artisanal ice cream shop demo website for Melty Scoopy (Sri Lanka) | Stack | [Live demo](meltyscoop.netlify.app) |
+| Crochet Wanderland | Handmade crochet bouquets, cozy wearables and cute amigurumi, crafted stitch by stitch in Sri Lanka. | Stack | [Live demo](crochetwonderlandstore.netlify.app) |
+| Velor Prefume | VAELOR is an immersive 3D perfume store from Sri Lanka, | Stack | [Live demo](https://example.com) |
 
 ### 🖥️ Windows apps
 
