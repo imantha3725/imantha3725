@@ -2,6 +2,8 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Imantha Sandirigama, Full Stack Software Engineer" />
 
+<img src="./assets/typing.svg" width="100%" alt="I build business systems and Windows apps. Open to work." />
+
 <img src="https://komarev.com/ghpvc/?username=imantha3725&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
@@ -30,6 +32,8 @@ const imantha = {
 </tr>
 </table>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 📬 Connect With Me
 
 <div align="center">
@@ -39,6 +43,8 @@ const imantha = {
 [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imanthasandirigama23@gmail.com)
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Showcase
 
@@ -58,6 +64,8 @@ All three are live now. [Email me](mailto:imanthasandirigama23@gmail.com?subject
 <tr>
 <td width="50%" valign="top">
 
+<img src="./assets/vpn.svg" width="100%" alt="Animated VPN shield" />
+
 #### 🛡️ VPN App
 Desktop VPN application for Windows.<br/>
 `Go` `Wails` `React`
@@ -66,6 +74,8 @@ Desktop VPN application for Windows.<br/>
 
 </td>
 <td width="50%" valign="top">
+
+<img src="./assets/equalizer.svg" width="100%" alt="Animated equalizer bars" />
 
 #### 🎚️ Audio Equalizer & Manager
 Equalizer and audio manager for Windows.<br/>
@@ -76,6 +86,8 @@ Equalizer and audio manager for Windows.<br/>
 </td>
 </tr>
 </table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📦 More Projects
 
@@ -90,6 +102,8 @@ Equalizer and audio manager for Windows.<br/>
 | [**Library Management**](https://github.com/imantha3725/EAD_CW-Library-Management-System) | Library management system | TypeScript |
 | [**Laravel CRUD**](https://github.com/imantha3725/Laravel-Crud-App) | CRUD app with MVC architecture | PHP, Laravel |
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -101,6 +115,8 @@ Equalizer and audio manager for Windows.<br/>
 <img src="https://skillicons.dev/icons?i=js,ts,php,java,py,go,rust,kotlin,cs,html,css,react,nextjs,tailwind,bootstrap,laravel,nodejs,express,spring,electron,tauri,postgres,mysql,sqlite,mongodb,supabase,firebase,aws,gcp,docker,git,github,vscode,figma,xd,ps,pr,pytorch,tensorflow,sklearn,vitest&perline=10&theme=dark" alt="Tech stack icons" />
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
 
@@ -114,4 +130,10 @@ Equalizer and audio manager for Windows.<br/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imantha3725&theme=github_dark" width="49%" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=imantha3725&theme=github-dark-blue&hide_border=true" width="49%" alt="Contribution streak" />
 
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/imantha3725/imantha3725/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </div>
